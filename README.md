@@ -1,5 +1,8 @@
 # Docker image for W3C/HTML5 validator
 
+> [!IMPORTANT]
+> This project is no longer maintained. The image stays available and gets no updates. Use <https://github.com/validator/validator>.
+
 Provides W3C Markup Validation Service and Nu Html Checker (v.Nu).
 
 ## Dependencies
